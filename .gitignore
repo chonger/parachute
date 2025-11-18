@@ -1,0 +1,72 @@
+# Unreal Engine
+# Build and intermediate files
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+
+# User-specific files
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.opensdf
+*.sdf
+*.VC.db
+*.VC.opendb
+*.vscode/
+
+# Compiled source files
+*.pdb
+*.exe
+*.dll
+*.app
+*.dylib
+*.so
+*.a
+*.lib
+*.apk
+*.xcodeproj
+*.xcworkspace
+
+# Mac OS files
+.DS_Store
+
+# Windows files
+Thumbs.db
+
+# Logs
+*.log
+
+# Crash reports
+*.dmp
+
+# Backup files
+*.bak
+*.tmp
+
+# Python virtual environments
+.env/
+.venv/
+
+# Unreal Plugin temp files
+*.xcodeproj
+*.xcworkspace
+
+# Ignore local collections
+Content/Developers/
+
+# Ignore local config
+Config/DefaultEditorPerProjectUserSettings.ini
+Config/DefaultEditorUserSettings.ini
+Config/DefaultEditorLayout.ini
+Config/DefaultEditorLayoutPerProjectUserSettings.ini
+Config/DefaultEditorKeyBindings.ini
+Config/DefaultEditorKeyBindingsPerProjectUserSettings.ini
+Config/DefaultInput.ini
+Config/DefaultInputPerProjectUserSettings.ini
+Config/DefaultGameUserSettings.ini
+Config/DefaultGameUserSettingsPerProjectUserSettings.ini
+
+# Ignore VS Code settings
+.vscode/
